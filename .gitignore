@@ -1,0 +1,6 @@
+.env
+dump
+__pycache__
+indexes_local_agent_due-diligence_due-diligence.documents
+indexes_local_agent_due-diligence_due-diligence.index
+venv

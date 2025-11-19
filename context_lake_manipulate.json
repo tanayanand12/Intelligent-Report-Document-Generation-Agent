@@ -1,0 +1,50 @@
+{
+  "general_information": {
+    "artifacts": {
+      "company_legal_name": { "data": "Solaris Endovascular, Inc." },
+      "company_address": { "data": "123 Innovation Drive, Medtech City, CA 94000" }
+    },
+    "analytical_context": "Solaris Endovascular is a leading innovator..."
+  },
+  "sales_and_marketing": {
+    "artifacts": {
+      "tam_procedures_raw": { "data": "2.1M procedures" },
+      "market_size_cagr_raw": { "data": "$750M (12% CAGR)" }
+    },
+    "analytical_context": "The market for endovascular solutions is rapidly expanding..."
+  },
+  "management": {
+    "artifacts": {
+      "org_chart_raw": {
+        "data": "CEO: Sarah Chen, reports: [CTO: Mike Johnson, CFO: David Lee, COO: Emily Rodriguez], Mike Johnson reports: [VP Engineering: Kenji Tanaka], Emily Rodriguez reports: [VP Operations: Maria Garcia]"
+      },
+      "board_of_directors_raw": {
+        "data": ["Dr. Sarah Chen", "Mr. David Lee", "Ms. Anya Sharma (Investor)", "Mr. Robert Brown (Independent)"]
+      }
+    },
+    "analytical_context": "The management team is led by experienced executives..."
+  },
+  "finance_and_deal_terms": {
+    "artifacts": {
+      "burn_rate_runway_raw": { "data": "$500K/month, 18 months runway" },
+      "cap_table_raw": [
+        {
+          "Stockholder": "Founders (Common)",
+          "Shares": 5000000,
+          "Ownership Percentage": "50.0%"
+        },
+        {
+          "Stockholder": "Series A Investors (Preferred)",
+          "Shares": 3000000,
+          "Ownership Percentage": "30.0%"
+        },
+        {
+          "Stockholder": "Employee Option Pool (Common)",
+          "Shares": 2000000,
+          "Ownership Percentage": "20.0%"
+        }
+      ]
+    },
+    "analytical_context": "The company's financial standing is solid post-Series A..."
+  }
+}

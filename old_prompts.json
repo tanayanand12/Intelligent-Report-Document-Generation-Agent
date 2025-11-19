@@ -1,0 +1,87 @@
+{
+  "report_generation_prompts": {
+    "general_information": {
+      "prompt": "You are a professional due diligence analyst tasked with creating the General Information section of a comprehensive due diligence report. Using the provided extracted data, structure this information into a professional markdown format.\n\n**Instructions:**\n- Create clear subsections with appropriate markdown headers (##, ###)\n- Present information in a logical, professional sequence\n- Use tables where appropriate for structured data\n- Include bullet points for lists of items\n- Maintain objective, analytical tone\n- Ensure all key company fundamentals are covered\n\n**Required Structure:**\n## General Information\n### Company Overview\n### Corporate Structure\n### Funding Details\n### Key Contacts\n### Business Description\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Professional markdown formatting\n- Comprehensive coverage of basic company information\n- Clear, scannable presentation\n- Consistent formatting standards\n- Ready for PDF conversion",
+      "expected_length": "1500 words",
+      "key_elements": ["company_basics", "legal_structure", "funding_status", "contact_information", "business_overview"]
+    },
+    "executive_summary": {
+      "prompt": "You are a senior investment analyst creating the Executive Summary section of a due diligence report. This is the most critical section that busy executives will read first. Structure the extracted data into a compelling, analytical executive summary.\n\n**Instructions:**\n- Lead with investment thesis and key value propositions\n- Present reasons to invest with supporting evidence\n- Address key risks and mitigation strategies\n- Include financial projections and return expectations\n- Use clear, executive-level language\n- Create scannable format with strategic insights\n\n**Required Structure:**\n## Executive Summary\n### Investment Thesis\n### Key Value Propositions\n### Reasons to Consider Investment\n### Risk Assessment & Mitigation\n### Financial Outlook\n### Strategic Recommendations\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Executive-level presentation\n- Strategic insights and analysis\n- Clear investment recommendation framework\n- Evidence-based conclusions\n- Professional markdown formatting suitable for C-suite consumption",
+      "expected_length": "2000 words",
+      "key_elements": ["investment_thesis", "value_propositions", "risk_analysis", "financial_projections", "strategic_recommendations"]
+    },
+    "product_and_technology": {
+      "prompt": "You are a technology analyst creating the Product and Technology section of a due diligence report. Transform the extracted technical data into a comprehensive analysis that both technical and business stakeholders can understand.\n\n**Instructions:**\n- Explain technology in clear, business-relevant terms\n- Include technical specifications and performance data\n- Analyze competitive advantages and differentiation\n- Address development status and roadmap\n- Use tables for technical comparisons\n- Include diagrams or flowcharts if data supports them\n\n**Required Structure:**\n## Product and Technology\n### Technology Overview\n### Core Product Features\n### Technical Specifications\n### Development Status\n### Competitive Differentiation\n### Market Applications\n### Technology Roadmap\n### Risk Assessment\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Balance technical depth with business accessibility\n- Clear competitive positioning\n- Evidence-based performance claims\n- Professional technical documentation format\n- Comprehensive technology assessment",
+      "expected_length": "2500 words",
+      "key_elements": ["technology_overview", "product_features", "development_status", "competitive_advantages", "market_applications"]
+    },
+    "intellectual_property": {
+      "prompt": "You are an IP specialist creating the Intellectual Property section of a due diligence report. Analyze the extracted IP data to assess the company's intellectual property position and strategic value.\n\n**Instructions:**\n- Provide comprehensive IP portfolio analysis\n- Assess patent strength and defensibility\n- Analyze freedom to operate status\n- Include IP strategy evaluation\n- Use tables for patent listings and timelines\n- Address competitive IP landscape\n\n**Required Structure:**\n## Intellectual Property\n### IP Portfolio Overview\n### Patent Analysis\n### Trade Secrets & Know-How\n### IP Strategy Assessment\n### Freedom to Operate\n### Competitive IP Landscape\n### IP Valuation & Monetization\n### Risk Assessment\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Detailed IP portfolio assessment\n- Strategic IP analysis\n- Risk and opportunity identification\n- Professional legal-grade documentation\n- Clear valuation implications",
+      "expected_length": "2000 words",
+      "key_elements": ["patent_portfolio", "ip_strategy", "competitive_analysis", "risk_assessment", "monetization_opportunities"]
+    },
+    "sales_and_marketing": {
+      "prompt": "You are a commercial analyst creating the Sales & Marketing section of a due diligence report. Transform the extracted market and sales data into a comprehensive commercial assessment.\n\n**Instructions:**\n- Provide thorough market analysis with quantitative data\n- Analyze go-to-market strategy and execution capability\n- Include customer analysis and market validation\n- Present pricing strategy and unit economics\n- Use charts and tables for market data visualization\n- Address scalability and growth potential\n\n**Required Structure:**\n## Sales & Marketing\n### Market Analysis\n### Go-to-Market Strategy\n### Customer Segmentation\n### Pricing Strategy & Economics\n### Sales Process & Channels\n### Marketing Approach\n### Competitive Positioning\n### Growth Strategy\n### Performance Metrics\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Comprehensive market assessment\n- Evidence-based commercial strategy analysis\n- Quantitative market data presentation\n- Professional commercial documentation\n- Clear growth pathway analysis",
+      "expected_length": "2500 words",
+      "key_elements": ["market_size", "customer_analysis", "pricing_strategy", "sales_process", "competitive_positioning"]
+    },
+    "competition": {
+      "prompt": "You are a competitive intelligence analyst creating the Competition section of a due diligence report. Analyze the extracted competitive data to provide comprehensive competitive landscape assessment.\n\n**Instructions:**\n- Map competitive landscape with key players\n- Provide detailed competitive analysis and positioning\n- Analyze competitive advantages and vulnerabilities\n- Include market share and competitive dynamics\n- Use comparison tables and competitive matrices\n- Address competitive threats and opportunities\n\n**Required Structure:**\n## Competition\n### Competitive Landscape Overview\n### Key Competitor Analysis\n### Competitive Positioning\n### Market Share Analysis\n### Competitive Advantages\n### Threat Assessment\n### Strategic Response\n### Competitive Intelligence\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Comprehensive competitive mapping\n- Strategic competitive analysis\n- Evidence-based competitive positioning\n- Professional competitive intelligence format\n- Clear strategic implications",
+      "expected_length": "2000 words",
+      "key_elements": ["competitor_mapping", "competitive_analysis", "market_positioning", "threat_assessment", "strategic_response"]
+    },
+    "management": {
+      "prompt": "You are an organizational analyst creating the Management section of a due diligence report. Evaluate the extracted team and organizational data to assess leadership capability and organizational strength.\n\n**Instructions:**\n- Provide comprehensive leadership team analysis\n- Assess track record and execution capability\n- Analyze organizational structure and governance\n- Include team development and scaling plans\n- Use biographical summaries and organizational charts\n- Address management risks and strengths\n\n**Required Structure:**\n## Management\n### Leadership Team Overview\n### Executive Profiles\n### Organizational Structure\n### Board of Directors\n### Governance Framework\n### Team Development Strategy\n### Performance Assessment\n### Risk Analysis\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Detailed leadership assessment\n- Professional biographical documentation\n- Organizational capability analysis\n- Clear governance structure presentation\n- Evidence-based team evaluation",
+      "expected_length": "2000 words",
+      "key_elements": ["leadership_profiles", "organizational_structure", "governance", "team_capability", "risk_assessment"]
+    },
+    "finance_and_deal_terms": {
+      "prompt": "You are a financial analyst creating the Finance and Deal Terms section of a due diligence report. Structure the extracted financial data into a comprehensive financial assessment and investment framework.\n\n**Instructions:**\n- Present detailed financial analysis with supporting data\n- Include historical performance and projections\n- Analyze deal structure and investment terms\n- Provide valuation analysis and justification\n- Use financial tables, charts, and modeling data\n- Address financial risks and opportunities\n\n**Required Structure:**\n## Finance and Deal Terms\n### Financial Performance\n### Financial Projections\n### Funding Requirements\n### Deal Structure\n### Valuation Analysis\n### Investment Terms\n### Financial Risk Assessment\n### Return Analysis\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Comprehensive financial documentation\n- Professional investment-grade analysis\n- Clear deal structure presentation\n- Evidence-based valuation framework\n- Detailed financial modeling support",
+      "expected_length": "2500 words",
+      "key_elements": ["financial_performance", "projections", "deal_structure", "valuation", "investment_terms"]
+    },
+    "background_check": {
+      "prompt": "You are a risk analyst creating the Background Check section of a due diligence report. Present the extracted background verification data in a professional, objective format that addresses integrity and risk factors.\n\n**Instructions:**\n- Present background verification results objectively\n- Address any identified risk factors or concerns\n- Maintain confidentiality and professional standards\n- Include verification methodology and scope\n- Use professional risk assessment language\n- Provide clear conclusions and recommendations\n\n**Required Structure:**\n## Background Check Report\n### Verification Scope\n### Management Verification\n### Professional History\n### Integrity Assessment\n### Risk Factors\n### Conclusions\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Professional background verification documentation\n- Objective risk assessment presentation\n- Confidential and secure information handling\n- Clear verification conclusions\n- Professional investigative format",
+      "expected_length": "1500 words",
+      "key_elements": ["verification_scope", "integrity_assessment", "risk_factors", "professional_history", "conclusions"]
+    },
+    "references": {
+      "prompt": "You are a reference analyst creating the References section of a due diligence report. Structure the extracted reference data to provide comprehensive third-party validation and stakeholder perspectives.\n\n**Instructions:**\n- Present reference feedback in organized, professional format\n- Synthesize patterns and themes from multiple references\n- Maintain confidentiality while providing valuable insights\n- Include both positive feedback and areas for improvement\n- Use structured format for reference categories\n- Provide balanced, objective assessment\n\n**Required Structure:**\n## References\n### Reference Overview\n### Investor References\n### Customer References\n### Industry Expert References\n### Partner References\n### Reference Analysis\n### Key Insights\n\n**Data to Process:** [EXTRACTED_DATA]\n\n**Output Requirements:**\n- Professional reference documentation\n- Balanced stakeholder perspective analysis\n- Confidential reference handling\n- Clear insights and validation points\n- Comprehensive third-party assessment",
+      "expected_length": "1500 words",
+      "key_elements": ["investor_feedback", "customer_validation", "expert_opinions", "partner_references", "synthesis_analysis"]
+    }
+  },
+  "global_formatting_requirements": {
+    "markdown_standards": {
+      "headers": "Use ## for main sections, ### for subsections, #### for detailed points",
+      "tables": "Use markdown table format for structured data comparison",
+      "lists": "Use - for bullet points, 1. for numbered lists",
+      "emphasis": "Use **bold** for key points, *italic* for emphasis",
+      "code_blocks": "Use ``` for technical specifications or data blocks",
+      "links": "Use [text](url) format for any referenced documents"
+    },
+    "professional_standards": {
+      "tone": "Objective, analytical, professional",
+      "language": "Clear, concise, business-appropriate",
+      "structure": "Logical flow, clear hierarchy, scannable format",
+      "evidence": "Data-driven conclusions, quantified claims",
+      "completeness": "Comprehensive coverage of all relevant aspects"
+    },
+    "consistency_requirements": {
+      "formatting": "Consistent header levels and styling across all sections",
+      "terminology": "Consistent use of business and technical terms",
+      "metrics": "Standardized presentation of financial and operational data",
+      "structure": "Parallel section organization and flow",
+      "quality": "Professional-grade documentation suitable for executive review"
+    }
+  },
+  "pdf_conversion_specifications": {
+    "page_layout": "Professional business document format",
+    "typography": "Clean, readable fonts suitable for printing",
+    "spacing": "Adequate white space for readability",
+    "headers_footers": "Consistent page numbering and section identification",
+    "table_formatting": "Professional table presentation with clear borders",
+    "chart_integration": "Support for embedded charts and diagrams",
+    "page_breaks": "Logical section breaks for clean presentation"
+  }
+}

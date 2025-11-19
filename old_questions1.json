@@ -1,0 +1,131 @@
+{
+  "ultimate_due_diligence_extraction_weapon": {
+    "general_information": [
+      "What specific market positioning strategy differentiates this company from the top 3 competitors, and what quantitative evidence supports this differentiation?",
+      "What are the exact revenue dependencies by customer segment, geographic region, and product line over the past 3 years?",
+      "What precise regulatory compliance requirements create barriers to entry, and how does the company's compliance status compare to industry standards?",
+      "What specific strategic partnerships provide competitive moats, and what are the exact terms and exclusivity provisions of these relationships?",
+      "What exact operational metrics demonstrate scalability potential, and what are the documented bottlenecks to scaling?",
+      "Solaris Endovascular primary address",
+      "Solaris Endovascular primary contact information (name, email, phone)",
+      "Solaris Endovascular brief company description",
+      "Solaris Endovascular industry",
+      "Solaris Endovascular funding stage",
+      "Solaris Endovascular capital seeking amount",
+      "Solaris Endovascular pre-money valuation",
+      "Solaris Endovascular raise instrument (e.g., Equity, Convertible Note)",
+      "Solaris Endovascular pitch deck link"
+
+
+    ],
+    "executive_summary": [
+      "What specific market inefficiencies does this company exploit, and what quantifiable evidence proves these inefficiencies exist and are sustainable?",
+      "What exact financial metrics demonstrate superior unit economics compared to the industry median, and what drives these superior economics?",
+      "What precise competitive advantages have quantifiable durability beyond 24 months, and what evidence supports this timeline?",
+      "What exact scenario analysis demonstrates resilience under adverse market conditions, including specific stress test results?",
+      "What specific risk mitigation strategies address the top 3 identified risks, and what measurable success criteria validate these strategies?",
+      "List of key due diligence team participants for Solaris Endovascular",
+      "Extract 'Reasons to Consider an Investment' section for Solaris Endovascular",
+      "Extract 'Potential Challenges/Considerations' section for Solaris Endovascular"
+    ],
+    "due_diligence_team_biographies": [
+      "Find and extract all biographies for the Due Diligence Team reviewing {COMPANY_NAME}.",
+   " Analyze the collective expertise of the due diligence team for {COMPANY_NAME}. What skills are present or missing?"
+      ],
+    "product_and_technology": [
+      "What specific technical architecture decisions provide sustainable competitive advantages, and what are the exact switching costs competitors would face to replicate these decisions?",
+      "What precise performance benchmarks demonstrate superiority over existing solutions, including specific test results, methodologies, and comparative data?",
+      "What exact intellectual property claims cover the core value proposition, and what specific prior art analysis supports the strength of these claims?",
+      "What specific technical risks could render the technology obsolete, and what concrete mitigation strategies address each identified risk?",
+      "What precise development roadmap addresses identified technical limitations, including specific timelines, resource requirements, and success criteria?",
+      "Find the detailed 'Instructions for Use' for Solaris Endovascular's primary product (e.g., SAPH device).",
+      "Find the 'Instructions for Use' for the main competing product to Solaris Endovascular's device (e.g., TR Band).",
+      "Extract the human trials and testing data for Solaris Endovascular's product, including number of patients, success rate, and adverse events.",
+      "What are the 'Future Applications' for Solaris Endovascular's technology?",
+      "Find the link to the 'Quote Package' or engineering specifications for Solaris Endovascular's product."
+    ],
+    "intellectual_property": [
+      "What specific patent claims create defensible market positions, and what exact competitive analysis demonstrates the difficulty of designing around these claims?",
+      "What precise freedom-to-operate analysis identifies potential infringement risks, and what specific mitigation strategies address each identified risk?",
+      "What exact patent prosecution strategy maximizes commercial value, including specific claim scope decisions and international filing priorities?",
+      "What specific trade secret protection measures prevent knowledge transfer, and what quantifiable evidence demonstrates the effectiveness of these measures?",
+      "What precise patent portfolio monetization opportunities exist, including specific licensing revenue projections and strategic partnership possibilities?",
+      "What is the title, publication number, and filing date of Solaris Endovascular's key patent application?",
+      "What is the current status of Solaris Endovascular's patent application?",
+      "What is Solaris Endovascular's regulatory pathway (e.g., 'Class II 510(k) device') and what is the predicate device?",
+      "Find the link to the 'FDA Pre-Submission Request' document for Solaris Endovascular."
+    ],
+    "sales_and_marketing": [
+      "What specific customer acquisition metrics demonstrate product-market fit, including exact conversion rates, customer acquisition costs, and lifetime value calculations with supporting data?",
+      "What precise market penetration strategy addresses the identified total addressable market, including specific go-to-market tactics and measurable milestones?",
+      "What exact pricing strategy optimization analysis demonstrates margin sustainability, including price elasticity studies and competitive pricing intelligence?",
+      "What precise customer retention metrics demonstrate product stickiness, including churn analysis, expansion revenue data, and net revenue retention calculations?",
+      "What specific sales process inefficiencies have been identified and quantified, and what concrete optimization strategies address each inefficiency?",
+      "What is the Total Available Market (TAM) in procedures per year for Solaris Endovascular's product?",
+      "What is the projected market size in USD and the estimated CAGR for Solaris Endovascular's market?",
+      "Extract Solaris Endovascular's 'Execution Plan' (e.g., Plan A, Plan B, Plan C).",
+      "Extract Solaris Endovascular's commercialization roadmap text (e.g., 'Design Qualification', 'Market Clearance', 'Acquisition').",
+      "What is Solaris Endovascular's product Average Selling Price (ASP), Cost of Goods Sold (COGS), and Gross Profit percentage?"
+    ],
+    "competition": [
+      "What specific competitive response scenarios have been modeled, and what exact strategic countermeasures address each identified competitive threat?",
+      "What precise market share capture strategy addresses identified competitive vulnerabilities, including specific tactics and measurable success criteria?",
+      "What exact competitive intelligence gathering processes provide early warning of market threats, and what specific response protocols exist for each threat type?",
+      "What specific sustainable competitive advantages resist commoditization, and what quantitative evidence supports the durability of these advantages?",
+      "What precise competitive positioning strategy exploits identified market gaps, and what measurable evidence validates the existence and accessibility of these gaps?",
+      "Who is the current market leader against Solaris Endovascular and what is their estimated market share?",
+      "What are the names of other key competitors to Solaris Endovascular?",
+      "Find data comparing 'Post-procedure Nursing Care per case, minutes' for Solaris Endovascular's product (e.g., SAPH) vs. the competitor (e.g., Compression).",
+      "What is the estimated cost savings per case from using Solaris Endovascular's product?",
+      "What are the key qualitative disadvantages of the primary competitor to Solaris Endovascular?"
+    ],
+    "management": [
+      "What specific leadership track record demonstrates execution capability in similar market conditions, including exact metrics from previous roles and quantifiable outcomes?",
+      "What precise organizational design supports rapid scaling, and what specific evidence demonstrates the effectiveness of this design in comparable situations?",
+      "What exact decision-making processes ensure strategic alignment, and what measurable outcomes validate the effectiveness of these processes?",
+      "What specific talent acquisition strategy addresses identified skill gaps, and what concrete evidence demonstrates the company's ability to attract and retain top talent?",
+      "What precise performance management systems drive accountability, and what quantifiable evidence demonstrates the correlation between these systems and business outcomes?",
+      "Extract Solaris Endovascular's organizational chart text, including key roles.",
+      "Find and extract all professional biographies for the core executive management team of Solaris Endovascular (e.g., CEO, President, CMO).",
+      "Who is on the Board of Directors for Solaris Endovascular?"
+    ],
+    "finance_and_deal_terms": [
+      "What specific financial model assumptions drive valuation, and what exact sensitivity analysis demonstrates the robustness of these assumptions under various scenarios?",
+      "What precise capital allocation strategy optimizes investor returns, and what quantifiable evidence supports the projected return multiples?",
+      "What exact cash flow optimization strategies address identified working capital requirements, and what specific metrics demonstrate the effectiveness of these strategies?",
+      "What specific exit strategy scenarios maximize investor liquidity, and what concrete evidence supports the feasibility and timing of these scenarios?",
+      "What precise risk-adjusted return calculations justify the proposed valuation, and what exact comparable analysis validates these calculations?",
+      "Find the link to Solaris Endovascular's budget file (e.g., 'Budget 2025.xlsx').",
+      "Find the link to Solaris Endovascular's financial statements (e.g., 'Financial Statements Dec 2024').",
+      "What is Solaris Endovascular's monthly burn rate and current months of runway?",
+      "What is the target acquisition price and estimated ROI for Solaris Endovascular?",
+      "Extract the full 'CAP Table' for Solaris Endovascular including all stockholders, shares, and ownership percentages.",
+      "Extract the summary of the 'Deal Terms' for Solaris Endovascular's current round."
+    ],
+    "background_check": [
+      "What specific due diligence processes validate management integrity beyond standard background checks, and what exact red flags would trigger additional investigation?",
+      "What precise reference validation methodology ensures accuracy of provided information, and what specific verification processes address potential bias in references?",
+      "What exact financial integrity checks reveal potential conflicts of interest, and what specific disclosure requirements address identified conflicts?",
+      "What specific litigation or regulatory history analysis reveals potential reputational risks, and what concrete mitigation strategies address each identified risk?",
+      "What precise character assessment methodology validates cultural fit and ethical alignment, and what measurable criteria define acceptable standards?",
+      "What firm was used to conduct the background check for Solaris Endovascular's management?",
+      "What specific checks were performed in the background check for Solaris Endovascular?",
+      "What is the process for an investor to get a copy of the complete background check report for Solaris Endovascular?"
+    ],
+    "term_sheet": [
+      "Extract the full, verbatim 'Term Sheet' for Solaris Endovascular's Series A Preferred Stock Financing.",
+        "Analyze the investor-friendliness of Solaris Endovascular's term sheet.",
+        "What specific terms in Solaris Endovascular's term sheet could create friction in future rounds or at exit?",
+        "How do the 'Drag-Along Rights' and 'Right of First Refusal' in Solaris Endovascular's term sheet affect minority investors?"
+
+    ],
+
+    "investor_reference_letters":[
+      "What specific reference validation methodology eliminates selection bias, and what exact questions reveal both strengths and weaknesses in management performance?",
+      "What precise customer satisfaction metrics correlate with business performance, and what specific evidence demonstrates the reliability of these correlations?",
+      "What exact industry expert opinions validate market opportunity assumptions, and what specific credentials and track records support the credibility of these experts?",
+      "What specific partner relationship analysis reveals strategic value creation, and what measurable outcomes demonstrate successful partnership execution?",
+      "What precise third-party validation sources provide independent verification of company claims, and what exact methodology ensures the objectivity of these sources?"
+    ]
+  }
+}
